@@ -1,0 +1,16 @@
+Group	Area	Name
+所属组	所属区域	植物名
+Normal	Plant	YiZhongRaspberryYC
+Normal	Plant	TreePine
+Normal	Plant	TreePoplar
+Normal	Plant	TreePine
+Normal	Plant	TreePine_Big
+Normal	Plant	TreeGinkgo_Big
+Normal	Plant	TreeJSLM
+Normal	Plant	TreeWTSMYC
+Normal	DisciplePlant	TreeLingTaoShuYC
+
+
+
+
+
